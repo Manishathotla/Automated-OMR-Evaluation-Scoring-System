@@ -62,7 +62,6 @@ def test_backend():
             with open(test_file_path, 'rb') as f:
                 files = {'files': (test_files[0], f, 'image/jpeg')}
                 response = requests.post(f"{base_url}/upload-sheets", files=files)
-            
             if response.status_code == 200:
                 print("✅ Upload endpoint: PASSED")
                 data = response.json()
@@ -82,3 +81,4 @@ def test_backend():
 
 if __name__ == "__main__":
     test_backend()
+
